@@ -1,0 +1,23 @@
+import rclpy
+from rclpy.node import Node
+from std_msgs.msg import Float32
+
+class DataProcessor(Node):
+    def __init__(self):
+        super().__init__('data_processor')
+        self.subscription = self.create_subscription(
+            Float32, '/sensor_value', self.listener_callback, 10)
+        self.publisher_ = self.create_publisher(Float32, '/processed_value', 10)
+
+    def listener_callback(self, msg):
+        processed_data = msg.data * 2.0
+        new_msg = Float32()
+        new_msg.data = processed_data
+        self.publisher_.publish(new_msg)
+
+def main(args=None):
+    rclpy.init(args=args)
+    node = DataProcessor()
+    rclpy.spin(node)
+    node.destroy_node()
+    rclpy.shutdown()

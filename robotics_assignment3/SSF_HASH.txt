@@ -1,0 +1,7 @@
+
+===== SSF RAW =====
+220610018|tunabahadir|220610018|b3be40f070b44f68a3337cfdb2aa1a26|N/A|c0:18:03:81:5a:05,34:6f:24:e9:1a:9f|2025-11-27T05:07:56Z
+
+===== SSF SHA256 =====
+954b71e4c7d9504fb937e98a952700e161add68908e793fb5b68ba2a9340baf2
+Kaydedildi: /home/tunabahadir/SSF_HASH.txt
